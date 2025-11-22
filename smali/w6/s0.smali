@@ -1,0 +1,115 @@
+.class public final Lw6/s0;
+.super Ljava/lang/Object;
+.source "r8-map-id-a33fdd6d1a0dd2eae9c218bde5974cbe33174f9c56fbecfc1a0841e3e8f28fa0"
+
+# interfaces
+.implements Lkotlinx/serialization/KSerializer;
+
+
+# static fields
+.field public static final a:Lw6/s0;
+
+.field public static final b:Lw6/k0;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lw6/s0;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lw6/s0;->a:Lw6/s0;
+
+    .line 7
+    .line 8
+    new-instance v0, Lw6/k0;
+
+    .line 9
+    .line 10
+    const-string v1, "kotlin.Short"
+
+    .line 11
+    .line 12
+    sget-object v2, Lu6/e;->k:Lu6/e;
+
+    .line 13
+    .line 14
+    invoke-direct {v0, v1, v2}, Lw6/k0;-><init>(Ljava/lang/String;Lu6/f;)V
+
+    .line 15
+    .line 16
+    .line 17
+    sput-object v0, Lw6/s0;->b:Lw6/k0;
+
+    .line 18
+    .line 19
+    return-void
+.end method
+
+
+# virtual methods
+.method public final deserialize(Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-interface {p1}, Lkotlinx/serialization/encoding/Decoder;->z()S
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    invoke-static {p1}, Ljava/lang/Short;->valueOf(S)Ljava/lang/Short;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    return-object p1
+.end method
+
+.method public final getDescriptor()Lkotlinx/serialization/descriptors/SerialDescriptor;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lw6/s0;->b:Lw6/k0;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final serialize(Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p2, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p2}, Ljava/lang/Number;->shortValue()S
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p2
+
+    .line 7
+    invoke-interface {p1, p2}, Lkotlinx/serialization/encoding/Encoder;->g(S)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method

@@ -1,0 +1,277 @@
+.class public final Lkotlinx/datetime/DateTimeUnit$DayBased;
+.super Lkotlinx/datetime/DateTimeUnit$DateBased;
+.source "r8-map-id-a33fdd6d1a0dd2eae9c218bde5974cbe33174f9c56fbecfc1a0841e3e8f28fa0"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lkotlinx/datetime/DateTimeUnit;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "DayBased"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lkotlinx/datetime/DateTimeUnit$DayBased$Companion;
+    }
+.end annotation
+
+.annotation runtime Ls6/i;
+    with = Lkotlinx/datetime/serializers/DayBasedDateTimeUnitSerializer;
+.end annotation
+
+
+# static fields
+.field public static final Companion:Lkotlinx/datetime/DateTimeUnit$DayBased$Companion;
+
+
+# instance fields
+.field private final days:I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lkotlinx/datetime/DateTimeUnit$DayBased$Companion;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, Lkotlinx/datetime/DateTimeUnit$DayBased$Companion;-><init>(Lkotlin/jvm/internal/f;)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, Lkotlinx/datetime/DateTimeUnit$DayBased;->Companion:Lkotlinx/datetime/DateTimeUnit$DayBased$Companion;
+
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public constructor <init>(I)V
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-direct {p0, v0}, Lkotlinx/datetime/DateTimeUnit$DateBased;-><init>(Lkotlin/jvm/internal/f;)V
+
+    .line 3
+    .line 4
+    .line 5
+    iput p1, p0, Lkotlinx/datetime/DateTimeUnit$DayBased;->days:I
+
+    .line 6
+    .line 7
+    if-lez p1, :cond_0
+
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :cond_0
+    const-string v0, "Unit duration must be positive, but was "
+
+    .line 11
+    .line 12
+    const-string v1, " days."
+
+    .line 13
+    .line 14
+    invoke-static {v0, p1, v1}, Lr2/a;->B(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    .line 19
+    .line 20
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p1
+
+    .line 24
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    throw v0
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    .line 1
+    if-eq p0, p1, :cond_1
+
+    .line 2
+    .line 3
+    instance-of v0, p1, Lkotlinx/datetime/DateTimeUnit$DayBased;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget v0, p0, Lkotlinx/datetime/DateTimeUnit$DayBased;->days:I
+
+    .line 8
+    .line 9
+    check-cast p1, Lkotlinx/datetime/DateTimeUnit$DayBased;
+
+    .line 10
+    .line 11
+    iget p1, p1, Lkotlinx/datetime/DateTimeUnit$DayBased;->days:I
+
+    .line 12
+    .line 13
+    if-ne v0, p1, :cond_0
+
+    .line 14
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 17
+    return p1
+
+    .line 18
+    :cond_1
+    :goto_0
+    const/4 p1, 0x1
+
+    .line 19
+    return p1
+.end method
+
+.method public final getDays()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lkotlinx/datetime/DateTimeUnit$DayBased;->days:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public hashCode()I
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lkotlinx/datetime/DateTimeUnit$DayBased;->days:I
+
+    .line 2
+    .line 3
+    const/high16 v1, 0x10000
+
+    .line 4
+    .line 5
+    xor-int/2addr v0, v1
+
+    .line 6
+    return v0
+.end method
+
+.method public times(I)Lkotlinx/datetime/DateTimeUnit$DayBased;
+    .locals 2
+
+    .line 2
+    new-instance v0, Lkotlinx/datetime/DateTimeUnit$DayBased;
+
+    iget v1, p0, Lkotlinx/datetime/DateTimeUnit$DayBased;->days:I
+
+    invoke-static {v1, p1}, Lkotlinx/datetime/internal/MathJvmKt;->safeMultiply(II)I
+
+    move-result p1
+
+    invoke-direct {v0, p1}, Lkotlinx/datetime/DateTimeUnit$DayBased;-><init>(I)V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic times(I)Lkotlinx/datetime/DateTimeUnit;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Lkotlinx/datetime/DateTimeUnit$DayBased;->times(I)Lkotlinx/datetime/DateTimeUnit$DayBased;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lkotlinx/datetime/DateTimeUnit$DayBased;->days:I
+
+    .line 2
+    .line 3
+    rem-int/lit8 v1, v0, 0x7
+
+    .line 4
+    .line 5
+    if-nez v1, :cond_0
+
+    .line 6
+    .line 7
+    div-int/lit8 v0, v0, 0x7
+
+    .line 8
+    .line 9
+    const-string v1, "WEEK"
+
+    .line 10
+    .line 11
+    invoke-virtual {p0, v0, v1}, Lkotlinx/datetime/DateTimeUnit;->formatToString(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    return-object v0
+
+    .line 16
+    :cond_0
+    const-string v1, "DAY"
+
+    .line 17
+    .line 18
+    invoke-virtual {p0, v0, v1}, Lkotlinx/datetime/DateTimeUnit;->formatToString(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    return-object v0
+.end method

@@ -1,0 +1,37 @@
+.class public abstract LT/e;
+.super Ljava/lang/Object;
+.source "r8-map-id-a33fdd6d1a0dd2eae9c218bde5974cbe33174f9c56fbecfc1a0841e3e8f28fa0"
+
+
+# static fields
+.field public static final a:F
+
+.field public static final b:LT/Q;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const-wide/high16 v0, 0x4050000000000000L    # 64.0
+
+    .line 2
+    .line 3
+    double-to-float v0, v0
+
+    .line 4
+    sput v0, LT/e;->a:F
+
+    .line 5
+    .line 6
+    sget-object v0, LT/Q;->p:LT/Q;
+
+    .line 7
+    .line 8
+    sput-object v0, LT/e;->b:LT/Q;
+
+    .line 9
+    .line 10
+    return-void
+.end method

@@ -1,0 +1,168 @@
+.class public final Lkotlinx/datetime/serializers/DayOfWeekSerializer;
+.super Ljava/lang/Object;
+.source "r8-map-id-a33fdd6d1a0dd2eae9c218bde5974cbe33174f9c56fbecfc1a0841e3e8f28fa0"
+
+# interfaces
+.implements Lkotlinx/serialization/KSerializer;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lkotlinx/serialization/KSerializer;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lkotlinx/datetime/serializers/DayOfWeekSerializer;
+
+
+# instance fields
+.field private final synthetic $$delegate_0:Lkotlinx/serialization/KSerializer;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlinx/serialization/KSerializer;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lkotlinx/datetime/serializers/DayOfWeekSerializer;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lkotlinx/datetime/serializers/DayOfWeekSerializer;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lkotlinx/datetime/serializers/DayOfWeekSerializer;->INSTANCE:Lkotlinx/datetime/serializers/DayOfWeekSerializer;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const-string v0, "kotlinx.datetime.DayOfWeek"
+
+    .line 5
+    .line 6
+    invoke-static {}, Lkotlinx/datetime/DayOfWeek;->values()[Lkotlinx/datetime/DayOfWeek;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    invoke-static {v0, v1}, Lkotlinx/datetime/serializers/MonthSerializersKt;->createEnumSerializer(Ljava/lang/String;[Ljava/lang/Enum;)Lkotlinx/serialization/KSerializer;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    iput-object v0, p0, Lkotlinx/datetime/serializers/DayOfWeekSerializer;->$$delegate_0:Lkotlinx/serialization/KSerializer;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic deserialize(Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+    .locals 0
+
+    .line 2
+    invoke-virtual {p0, p1}, Lkotlinx/datetime/serializers/DayOfWeekSerializer;->deserialize(Lkotlinx/serialization/encoding/Decoder;)Lkotlinx/datetime/DayOfWeek;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public deserialize(Lkotlinx/serialization/encoding/Decoder;)Lkotlinx/datetime/DayOfWeek;
+    .locals 1
+
+    .line 1
+    const-string v0, "decoder"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lkotlinx/datetime/serializers/DayOfWeekSerializer;->$$delegate_0:Lkotlinx/serialization/KSerializer;
+
+    invoke-interface {v0, p1}, Ls6/b;->deserialize(Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lkotlinx/datetime/DayOfWeek;
+
+    return-object p1
+.end method
+
+.method public getDescriptor()Lkotlinx/serialization/descriptors/SerialDescriptor;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lkotlinx/datetime/serializers/DayOfWeekSerializer;->$$delegate_0:Lkotlinx/serialization/KSerializer;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ls6/k;->getDescriptor()Lkotlinx/serialization/descriptors/SerialDescriptor;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public bridge synthetic serialize(Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 2
+    check-cast p2, Lkotlinx/datetime/DayOfWeek;
+
+    invoke-virtual {p0, p1, p2}, Lkotlinx/datetime/serializers/DayOfWeekSerializer;->serialize(Lkotlinx/serialization/encoding/Encoder;Lkotlinx/datetime/DayOfWeek;)V
+
+    return-void
+.end method
+
+.method public serialize(Lkotlinx/serialization/encoding/Encoder;Lkotlinx/datetime/DayOfWeek;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "encoder"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "value"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lkotlinx/datetime/serializers/DayOfWeekSerializer;->$$delegate_0:Lkotlinx/serialization/KSerializer;
+
+    invoke-interface {v0, p1, p2}, Ls6/k;->serialize(Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+
+    return-void
+.end method

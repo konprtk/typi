@@ -1,0 +1,211 @@
+.class public final LL/s0;
+.super Lkotlin/jvm/internal/m;
+.source "r8-map-id-a33fdd6d1a0dd2eae9c218bde5974cbe33174f9c56fbecfc1a0841e3e8f28fa0"
+
+# interfaces
+.implements La6/a;
+
+
+# instance fields
+.field public final synthetic n:I
+
+.field public final synthetic o:Lu/l;
+
+.field public final synthetic p:LL/p0;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lu/l;LL/p0;I)V
+    .locals 0
+
+    .line 1
+    iput p3, p0, LL/s0;->n:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, LL/s0;->o:Lu/l;
+
+    .line 4
+    .line 5
+    iput-object p2, p0, LL/s0;->p:LL/p0;
+
+    .line 6
+    .line 7
+    const/4 p1, 0x0
+
+    .line 8
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/m;-><init>(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    iget v0, p0, LL/s0;->n:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, LL/s0;->p:LL/p0;
+
+    .line 7
+    .line 8
+    iget-object v0, v0, LL/p0;->g:Lkotlin/jvm/internal/m;
+
+    .line 9
+    .line 10
+    if-eqz v0, :cond_0
+
+    .line 11
+    .line 12
+    invoke-interface {v0}, La6/a;->invoke()Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    :cond_0
+    iget-object v0, p0, LL/s0;->o:Lu/l;
+
+    .line 16
+    .line 17
+    invoke-static {v0}, LK6/l;->m(Lu/l;)V
+
+    .line 18
+    .line 19
+    .line 20
+    sget-object v0, LK5/A;->a:LK5/A;
+
+    .line 21
+    .line 22
+    return-object v0
+
+    .line 23
+    :pswitch_0
+    iget-object v0, p0, LL/s0;->p:LL/p0;
+
+    .line 24
+    .line 25
+    invoke-virtual {v0}, LL/p0;->n()V
+
+    .line 26
+    .line 27
+    .line 28
+    iget-object v0, p0, LL/s0;->o:Lu/l;
+
+    .line 29
+    .line 30
+    invoke-static {v0}, LK6/l;->m(Lu/l;)V
+
+    .line 31
+    .line 32
+    .line 33
+    sget-object v0, LK5/A;->a:LK5/A;
+
+    .line 34
+    .line 35
+    return-object v0
+
+    .line 36
+    :pswitch_1
+    iget-object v0, p0, LL/s0;->p:LL/p0;
+
+    .line 37
+    .line 38
+    invoke-virtual {v0}, LL/p0;->m()V
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object v0, p0, LL/s0;->o:Lu/l;
+
+    .line 42
+    .line 43
+    invoke-static {v0}, LK6/l;->m(Lu/l;)V
+
+    .line 44
+    .line 45
+    .line 46
+    sget-object v0, LK5/A;->a:LK5/A;
+
+    .line 47
+    .line 48
+    return-object v0
+
+    .line 49
+    :pswitch_2
+    iget-object v0, p0, LL/s0;->p:LL/p0;
+
+    .line 50
+    .line 51
+    const/4 v1, 0x0
+
+    .line 52
+    invoke-virtual {v0, v1}, LL/p0;->b(Z)Lkotlinx/coroutines/Job;
+
+    .line 53
+    .line 54
+    .line 55
+    iget-object v0, p0, LL/s0;->o:Lu/l;
+
+    .line 56
+    .line 57
+    invoke-static {v0}, LK6/l;->m(Lu/l;)V
+
+    .line 58
+    .line 59
+    .line 60
+    sget-object v0, LK5/A;->a:LK5/A;
+
+    .line 61
+    .line 62
+    return-object v0
+
+    .line 63
+    :pswitch_3
+    iget-object v0, p0, LL/s0;->p:LL/p0;
+
+    .line 64
+    .line 65
+    invoke-virtual {v0}, LL/p0;->d()V
+
+    .line 66
+    .line 67
+    .line 68
+    iget-object v0, p0, LL/s0;->o:Lu/l;
+
+    .line 69
+    .line 70
+    invoke-static {v0}, LK6/l;->m(Lu/l;)V
+
+    .line 71
+    .line 72
+    .line 73
+    sget-object v0, LK5/A;->a:LK5/A;
+
+    .line 74
+    .line 75
+    return-object v0
+
+    .line 76
+    nop
+
+    .line 77
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

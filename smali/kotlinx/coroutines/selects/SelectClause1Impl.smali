@@ -1,0 +1,160 @@
+.class public final Lkotlinx/coroutines/selects/SelectClause1Impl;
+.super Ljava/lang/Object;
+.source "r8-map-id-a33fdd6d1a0dd2eae9c218bde5974cbe33174f9c56fbecfc1a0841e3e8f28fa0"
+
+# interfaces
+.implements Lkotlinx/coroutines/selects/SelectClause1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<Q:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lkotlinx/coroutines/selects/SelectClause1<",
+        "TQ;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final clauseObject:Ljava/lang/Object;
+
+.field private final onCancellationConstructor:La6/f;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "La6/f;"
+        }
+    .end annotation
+.end field
+
+.field private final processResFunc:La6/f;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "La6/f;"
+        }
+    .end annotation
+.end field
+
+.field private final regFunc:La6/f;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "La6/f;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Object;La6/f;La6/f;La6/f;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "La6/f;",
+            "La6/f;",
+            "La6/f;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    iput-object p1, p0, Lkotlinx/coroutines/selects/SelectClause1Impl;->clauseObject:Ljava/lang/Object;
+
+    .line 3
+    iput-object p2, p0, Lkotlinx/coroutines/selects/SelectClause1Impl;->regFunc:La6/f;
+
+    .line 4
+    iput-object p3, p0, Lkotlinx/coroutines/selects/SelectClause1Impl;->processResFunc:La6/f;
+
+    .line 5
+    iput-object p4, p0, Lkotlinx/coroutines/selects/SelectClause1Impl;->onCancellationConstructor:La6/f;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/Object;La6/f;La6/f;La6/f;ILkotlin/jvm/internal/f;)V
+    .locals 0
+
+    and-int/lit8 p5, p5, 0x8
+
+    if-eqz p5, :cond_0
+
+    const/4 p4, 0x0
+
+    .line 6
+    :cond_0
+    invoke-direct {p0, p1, p2, p3, p4}, Lkotlinx/coroutines/selects/SelectClause1Impl;-><init>(Ljava/lang/Object;La6/f;La6/f;La6/f;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getClauseObject()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lkotlinx/coroutines/selects/SelectClause1Impl;->clauseObject:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getOnCancellationConstructor()La6/f;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "La6/f;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lkotlinx/coroutines/selects/SelectClause1Impl;->onCancellationConstructor:La6/f;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getProcessResFunc()La6/f;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "La6/f;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lkotlinx/coroutines/selects/SelectClause1Impl;->processResFunc:La6/f;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getRegFunc()La6/f;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "La6/f;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lkotlinx/coroutines/selects/SelectClause1Impl;->regFunc:La6/f;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
